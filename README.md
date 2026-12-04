@@ -32,6 +32,6 @@ Ce dépôt présente le travail réalisé en laboratoire. Les configurations ori
 
 ### Visuels du compte rendu
 
-- [Console du pfSense externe : WAN 172.31.4.96/21 et LAN 10.3.3.1/8](https://github.com/IB-sio/portfolio-imrane-boumaza/blob/3e0b2824f465e6f5d67f75ed7897381827659c01/assets/img/realisations/ap-fruit-console-pfext.webp)
-- [Poste Windows : tests DNS et configuration IP de pcmangue](https://github.com/IB-sio/portfolio-imrane-boumaza/blob/3e0b2824f465e6f5d67f75ed7897381827659c01/assets/img/realisations/ap-fruit-tests-dns.webp)
-- [Site privé affiché depuis le poste du LAN, avant la correction des accents](https://github.com/IB-sio/portfolio-imrane-boumaza/blob/3e0b2824f465e6f5d67f75ed7897381827659c01/assets/img/realisations/ap-fruit-site-prive.webp)
+- [Console du pfSense externe : WAN 172.31.4.96/21 et LAN 10.3.3.1/8](docs/visuels/ap-fruit-console-pfext.webp)
+- [Poste Windows : tests DNS et configuration IP de pcmangue](docs/visuels/ap-fruit-tests-dns.webp)
+- [Site privé affiché depuis le poste du LAN, avant la correction des accents](docs/visuels/ap-fruit-site-prive.webp)
